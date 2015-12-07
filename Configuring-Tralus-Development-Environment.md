@@ -1,5 +1,4 @@
 To start working with Tralus, you should configure it on your computer. The configurations contains:
-* Creating Database
 * Creating Website on IIS
 * Creating `TralusLocal\Win` and `TralusLocal\Web` folders
 
