@@ -10,7 +10,9 @@ All these jobs are automated via some PowerShell scripts. To use it follow these
 3. Run _PowerShell ISE_ (Run -> powershell_ise)
 4. Import the module ([Repo] is the address of your repository): 
 ``` PowerShell
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 Import-Module [Repo]\Tralus\Scripts\Tralus.psd1
 C:
 TralusBootstrap -Verbose
+Set-ExecutionPolicy -ExecutionPolicy Default
 ```
